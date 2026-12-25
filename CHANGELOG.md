@@ -1,5 +1,41 @@
 # webpack
 
+## 5.115.0
+
+### Minor Changes
+
+- Drop imports made unreachable by inlined constants on the left of `&&` or `||`. (by [@hai-x](https://github.com/hai-x) in [#24533](https://github.com/webpack/webpack/pull/24533))
+
+- Tree-shake namespaces destructured from a dynamic `import()`. (by [@hai-x](https://github.com/hai-x) in [#24532](https://github.com/webpack/webpack/pull/24532))
+
+### Patch Changes
+
+- Give used exports one-character names before two-character ones when mangling. (by [@alexander-akait](https://github.com/alexander-akait) in [#24516](https://github.com/webpack/webpack/pull/24516))
+
+- Keep `DefinePlugin` numbers, regular expressions and functions valid anywhere. (by [@alexander-akait](https://github.com/alexander-akait) in [#24521](https://github.com/webpack/webpack/pull/24521))
+
+- Keep what a function sets when its only call prints it in place. (by [@alexander-akait](https://github.com/alexander-akait) in [#24535](https://github.com/webpack/webpack/pull/24535))
+
+- Keep what functions called in place run when the output may use arrows. (by [@alexander-akait](https://github.com/alexander-akait) in [#24534](https://github.com/webpack/webpack/pull/24534))
+
+- Fix lost calls, wrong `this`, early `let` reads and invalid minified JavaScript. (by [@alexander-akait](https://github.com/alexander-akait) in [#24509](https://github.com/webpack/webpack/pull/24509))
+
+- Fix analyzable ESM output where `__webpack_public_path__` reads a `const`. (by [@alexander-akait](https://github.com/alexander-akait) in [#24515](https://github.com/webpack/webpack/pull/24515))
+
+- Store emitted asset content once in the filesystem cache instead of twice. (by [@alexander-akait](https://github.com/alexander-akait) in [#24523](https://github.com/webpack/webpack/pull/24523))
+
+- Fix POSIX character classes such as `[[:digit:]]` in globs to match Node.js. (by [@alexander-akait](https://github.com/alexander-akait) in [#24530](https://github.com/webpack/webpack/pull/24530))
+
+- Match shared prereleases in ranges like `>=2.0.0-rc.1 <3` as npm does. (by [@Godzy-Me](https://github.com/Godzy-Me) in [#24531](https://github.com/webpack/webpack/pull/24531))
+
+- Create the magic comment context only when a comment needs evaluating. (by [@alexander-akait](https://github.com/alexander-akait) in [#24529](https://github.com/webpack/webpack/pull/24529))
+
+- Fix CSS, HTML and Markdown output for invalid nesting, malformed input and templated tags. (by [@alexander-akait](https://github.com/alexander-akait) in [#24522](https://github.com/webpack/webpack/pull/24522))
+
+- Speed up watch rebuilds and hot updates by reusing unchanged module work. (by [@alexander-akait](https://github.com/alexander-akait) in [#24517](https://github.com/webpack/webpack/pull/24517))
+
+- Speed up production builds of projects with large import cycles. (by [@Godzy-Me](https://github.com/Godzy-Me) in [#24536](https://github.com/webpack/webpack/pull/24536))
+
 ## 5.114.4
 
 ### Patch Changes
